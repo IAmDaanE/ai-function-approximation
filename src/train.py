@@ -8,7 +8,7 @@ import argparse
 from utils import generate_sampled_x_values, get_full_x_values, function_stringparser
 
 pygame.init()
-screen = pygame.display.set_mode((980, 580))
+screen = pygame.display.set_mode((980, 580), pygame.SCALED | pygame.RESIZABLE)
 pygame.display.set_caption("Function Approximation Training")
 
 hidden_size = 64
