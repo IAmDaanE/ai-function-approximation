@@ -10,7 +10,7 @@ Train an AI model to take the shape of any mathematical function.
 
 ## About the Project
 
-This was written in python using my very own [barebones_ml](https://github.com/IAmDaanE/bare-bones-ml) machine learning library, this gives a nice UI overview of what is happening during training.  The function's are visualized using [pgplot](https://github.com/IAmDaanE/pygame-plot), a pygame graphing library I also wrote myself. The target function is sampled and these sample points are given as input to the network. It should then learn the function and give a y value for every x.
+This was written in python using my very own [barebones_ml](https://github.com/IAmDaanE/bare-bones-ml) machine learning library, this gives a nice UI overview of what is happening during training.  The function's are visualized using [pgplot](https://github.com/IAmDaanE/pygame-plot), a pygame graphing library based on matplotlib I also wrote myself. The target function is sampled and these sample points are given as input to the network. It should then learn the function and give a y value for every x.
 
 ## Starting Visual Training
 
