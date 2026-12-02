@@ -6,7 +6,7 @@ Train an AI model to take the shape of any mathematical function.
 
 <img width="1464" height="910" alt="Schermafbeelding 2026-10-18 171348" src="https://github.com/user-attachments/assets/eeef5c04-93dd-493c-8bb0-7b5ef6c3cda3" />
 
-*A sin wave with 40 sample points*
+*a sin wave with 40 sample points*
 
 ## About the Project
 
